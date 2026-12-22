@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Azure credentials and local configuration
+.azure/
+.azureml/
+config.local.json
+
+# Data and model artifacts
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+models/
+outputs/
+*.pkl
+*.joblib
+
+#IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
